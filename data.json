@@ -3,7 +3,7 @@
     "title": "BondStats Daily Yields",
     "source": "FRED",
     "frequency": "Daily run",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "note": "Some international series update monthly depending on source frequency."
   },
   "countries": [
@@ -12,11 +12,11 @@
       "label": "US 10Y",
       "seriesId": "DGS10",
       "sourceFrequency": "Daily",
-      "date": "2026-12-02",
-      "value": 5.07,
-      "previousDate": "2026-12-01",
-      "previousValue": 5.06,
-      "change": 0.010000000000000675
+      "date": "2026-12-03",
+      "value": 5.08,
+      "previousDate": "2026-12-02",
+      "previousValue": 5.07,
+      "change": 0.009999999999999787
     },
     {
       "country": "Germany",
